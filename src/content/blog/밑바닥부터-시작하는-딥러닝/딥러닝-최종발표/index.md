@@ -1,6 +1,6 @@
 ---
-title: 2500049_김현준_최종발표
-description: 딥러닝 프로젝트 최종 발표 잡음과 부하 변화에 강한 가벼운 베어링 고장진단 김현준 · 2500049 1 / 23
+title: 딥러닝_최종발표
+description: 딥러닝 프로젝트
 date: 2026-12-21T00:00:00.000Z
 source: obsidian
 image: ./assets/딥러닝-최종발표-page-01.webp
